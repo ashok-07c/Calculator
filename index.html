@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h3>Basic Calculator</h3>
+        <div class="container">
+            <div class="display">
+                <div class="output">
+                    
+                </div>
+                <button onclick="backspace()"><i class="material-icons">backspace</i></button>
+            </div>
+            <div class="buttons">
+                <button onclick="appendval('7')"  style="background-color:#D3D3D3 ; color: #000000">7</button>
+                <button onclick="appendval('8')" style="background-color:#D3D3D3 ; color: #000000">8</button>
+                <button onclick="appendval('9')" style="background-color:#D3D3D3 ; color: #000000">9</button>
+                <button onclick="appendval('+')" 
+                style="background-color:#808080 ; color: #FFFFFF">+</button>
+                
+                <button onclick="appendval('4')" style="background-color:#D3D3D3 ; color: #000000">4</button>
+                <button onclick="appendval('5')" style="background-color:#D3D3D3 ; color: #000000">5</button>
+                <button onclick="appendval('6')" style="background-color:#D3D3D3 ; color: #000000">6</button>
+                <button onclick="appendval('-')" style="background-color:#808080 ; color: #FFFFFF">-</button>
+                <button onclick="appendval('1')" style="background-color:#D3D3D3 ; color: #000000">1</button>
+                <button onclick="appendval('2')" style="background-color:#D3D3D3 ; color: #000000">2</button>
+                <button onclick="appendval('3')" style="background-color:#D3D3D3 ; color: #000000">3</button>
+                <button onclick="appendval('*')" style="background-color:#808080 ; color: #FFFFFF">*</button>
+                <button onclick="appendval('0')" style="background-color:#D3D3D3 ; color: #000000">0</button>
+                <button onclick="clearDisplay()" style="background-color:#FFA500; color:#FFFFFF">C</button>
+                <button onclick="appendval('/')" style="background-color:#808080 ; color: #FFFFFF">/</button>
+                <button onclick="calculate()" style="background-color:#FFFF00 ; color:black ">=</button>
+                
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
